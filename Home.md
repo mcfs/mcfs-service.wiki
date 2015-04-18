@@ -4,4 +4,4 @@ Major goals of McFS (Multi-cloud File System) project are the following:
 2. Enable users to combine these accounts to get a unified storage
 3. Access the above using different interfaces including web interface, local file system, etc
 
-More design details later...
+Refer to the [[design|Design]] page for more details.
