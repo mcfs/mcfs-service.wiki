@@ -16,9 +16,12 @@ Example:
 require 'yaml'
 require 'net/http'
 
+# TODO: add authorization key
+
 resp = Net::HTTP.get_response(URI('http://localhost:8080/api/v1/stores/list'))
 
-stores = YAML.load(resp.body) # ['c9af975f-7e26-425d-8323-ef20c1c52f74', 'bb2b7d74-1423-4b9b-ba1e-c134fa8de282']
+stores = YAML.load(resp.body) # [ 'c9af975f-7e26-425d-8323-ef20c1c52f74',
+                                  'bb2b7d74-1423-4b9b-ba1e-c134fa8de282' ]
 
 ```
 
