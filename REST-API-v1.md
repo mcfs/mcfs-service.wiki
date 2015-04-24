@@ -2,6 +2,9 @@ Version 1 of API provides endpoints to perform operations on Stores (local and r
 
 Prefix all the paths listed below with the URL `http://localhost:<port>/api/v1`. We do not pass any parameters over HTTP URLs and instead pass all request data as part of request body of an HTTP POST request. HTTP GET operations are allowed in cases where there is no need to send any request data (like retrieving all store names). Both request and response bodies are YAML formatted hash maps and/or arrays.
 
+# Stores
+Operations on /stores end-point.
+
 ## GET /stores/list
 Retrieve the list of all store names?
 
@@ -25,5 +28,22 @@ stores = YAML.load(resp.body) # [ 'c9af975f-7e26-425d-8323-ef20c1c52f74',
 
 ```
 
+## POST /stores/add
+Adds a new store to the service (presently supports only remote stores like Dropbox, Google Drive, etc.).
 
+### Request
+Request data is a hash map with the following fields.
 
+Field | Type | Description
+------|------|------------
+uuid | String | UUID that uniquely identifies this store (optional?)
+service | String | Name of service (TODO: add reference)
+token | String | OAuth authentication token
+
+### Response
+On success:
+HTTP response code?
+TBD
+
+On failure:
+<Table with HTTP response codes.>
