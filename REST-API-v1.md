@@ -9,10 +9,10 @@ Operations on /stores end-point.
 ## GET /stores/list
 Retrieve the list of all store names?
 
-### Request Data
-None
+### Request
+No data.
 
-### Response Data
+### Response
 Response would be an array of stores UUIDs. A UUID is of type String.
 
 Example:
@@ -41,14 +41,38 @@ uuid | String | UUID that uniquely identifies this store (optional?)
 service | String | Name of service (TODO: add reference)
 token | String | OAuth authentication token
 
-###Response
+### Response
 On success:
 HTTP response code?
 TBD
 
 On failure:
-<Table with HTTP response codes.>
+TODO: Table with HTTP response codes
 
 # Shares
+A share is a virtual filesystem that can span across one or more stores. NOTE: Advanced features like quotas, redundancy, etc are yet to be designed and implemented.
+
+## GET /shares/list
+Retrieve list of store UUIDs.
+
+### Request
+No data
+
+### Response
+Returns an array of share UUIDs.
+
+## POST /shares/add
+Add a new share.
+
+### Request
+Request data is a hash map with the following fields.
+
+Field | Type | Description
+------|------|------------
+uuid | String | UUID that uniquely identifies this share (optional?)
+stores | Array<String> | Array of store UUIDs to span the share across
+
+### Response
+TBD
 
 # File Systems
