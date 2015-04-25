@@ -118,3 +118,45 @@ TBD
 ## POST /filesystems/unmountns
 TBD
 
+## POST /filesystems/browse
+List the contents of a directory under a filesystem.
+
+### Request
+
+Field | Type | Description
+------|------|------------
+filesystem | String | UUID of the filesystem
+directory | String | Path to the directory which we want to list
+
+### Response
+Returns a Array of file names (String).
+
+## POST /filesystems/metadata
+Get metadata of a directory or file.
+
+### Request
+
+Field | Type | Description
+------|------|------------
+filesystem | String | UUID of the filesystem
+path | String | Path to the directory or file
+
+### Response
+
+Field | Type | Description
+------|------|------------
+type | Symbol | Type of entry (:directory, :file, :symlink)
+size | Integer | Size of file/symlink in bytes. 0 for directories.
+mtime | String? | Modification time
+
+## POST /filesystems/mkdir
+TBD
+
+## POST /filesystems/rmdir
+TBD
+
+## POST /filesystems/readfile
+TBD
+
+## POST /filesystems/writefile
+TBD
