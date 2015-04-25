@@ -70,9 +70,51 @@ Request data is a hash map with the following fields.
 Field | Type | Description
 ------|------|------------
 uuid | String | UUID that uniquely identifies this share (optional?)
-stores | Array<String> | Array of store UUIDs to span the share across
+stores | Array\<String\> | Array of store UUIDs to span the share across
 
 ### Response
 TBD
 
 # File Systems
+File Systems are mountable namespaces that are accessible by McFS clients using REST API.
+
+## GET /filesystems/list
+Retrieve list of known filesystem UUIDs.
+
+### Request
+No data required.
+
+### Response
+Returns an Array of filesystem UUIDs(Strings).
+
+## POST /filesystems/add
+Add a new filesystem.
+
+### Request
+Request data is a hash map with the following fields.
+
+Field | Type | Description
+------|------|------------
+uuid | String | UUID that uniquely identifies this filesystem (optional?)
+
+### Response
+TBD
+
+## POST /filesystems/mountns
+Mount a namespace under this filesystem.
+
+### Request
+
+Field | Type | Description
+------|------|------------
+filesystem | String | UUID of the filesystem
+namespace | String | UUID of the namespace to be mounted
+
+The namespace will be exposed a directory under the root of given filesystem. Name of the directory will be the namespace's UUID.
+
+### Response
+TBD
+
+## POST /filesystems/unmountns
+TBD
+
