@@ -173,4 +173,15 @@ size | String | Size of file. Needed?
 data | String | Contents of file. Encoded?
 
 ## POST /filesystems/writefile
+Write a file.
+
+### Request
+
+Field | Type | Description
+------|------|------------
+filesystem | String | UUID of the filesystem
+path | String | Path to the directory or file
+data | String | Contents of file. Encoded?
+
+### Response
 TBD
