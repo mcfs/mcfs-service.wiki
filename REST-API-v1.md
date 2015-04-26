@@ -156,7 +156,21 @@ TBD
 TBD
 
 ## POST /filesystems/readfile
-TBD
+Read contents of a file.
+
+### Request
+
+Field | Type | Description
+------|------|------------
+filesystem | String | UUID of the filesystem
+path | String | Path to the directory or file
+
+### Response
+
+Field | Type | Description
+------|------|------------
+size | String | Size of file. Needed?
+data | String | Contents of file. Encoded?
 
 ## POST /filesystems/writefile
 TBD
