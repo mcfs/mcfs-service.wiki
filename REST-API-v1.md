@@ -150,10 +150,20 @@ size | Integer | Size of file/symlink in bytes. 0 for directories.
 mtime | String? | Modification time
 
 ## POST /filesystems/mkdir
+Create a new directory
+
+### Request
+
+Field | Type | Description
+------|------|------------
+filesystem | String | UUID of the filesystem
+path | String | Path to the new directory
+
+### Response
 TBD
 
 ## POST /filesystems/rmdir
-TBD
+Delete a directory - use /delete for now
 
 ## POST /filesystems/readfile
 Read contents of a file.
@@ -163,7 +173,7 @@ Read contents of a file.
 Field | Type | Description
 ------|------|------------
 filesystem | String | UUID of the filesystem
-path | String | Path to the directory or file
+path | String | Path to the file
 
 ### Response
 
@@ -180,8 +190,21 @@ Write a file.
 Field | Type | Description
 ------|------|------------
 filesystem | String | UUID of the filesystem
-path | String | Path to the directory or file
+path | String | Path to the file
 data | String | Contents of file. Encoded?
+
+### Response
+TBD
+
+## POST /filesystems/delete
+Delete a file or directory.
+
+### Request
+
+Field | Type | Description
+------|------|------------
+filesystem | String | UUID of the filesystem
+path | String | Path to the directory or file
 
 ### Response
 TBD
