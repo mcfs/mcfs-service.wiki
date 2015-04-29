@@ -176,11 +176,7 @@ filesystem | String | UUID of the filesystem
 path | String | Path to the file
 
 ### Response
-
-Field | Type | Description
-------|------|------------
-size | String | Size of file. Needed?
-data | String | Contents of file. Encoded?
+Contents of the file. Encoded?
 
 ## POST /filesystems/writefile
 Write a file.
