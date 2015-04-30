@@ -204,3 +204,23 @@ path | String | Path to the directory or file
 
 ### Response
 TBD
+
+# Config
+Config endpoints can be used to retrieve configuration data.
+
+## POST /config/updates
+Retrieve any updates about change in service configuration.
+
+### Request
+
+Field | Type | Description
+------|------|------------
+lastid | Integer | Id of the last retrieved configuration. This field can be omitted when making the first call.
+
+### Response
+
+Field | Type | Description
+------|------|------------
+id | Integer | Id of the retrieved configuration command.
+cmd | Hash | The configuration command (as sent over REST).
+
