@@ -223,7 +223,7 @@ Response will be the next (single) update in configuration with its id. If there
 Field | Type | Description
 ------|------|------------
 id | Integer | Id of the retrieved configuration command.
-path | String | REST path on which the command need to be executed.
+path | String | REST path on which the command need to be executed (Ex. api/v1/filesystems/add).
 cmd | Hash | The configuration command (as sent over REST).
 
 You may need to continuously poll for configuration updates until a 'nil' is retrieved after which keep polling with a delay. This mechanism need to be following until an elegant notification technique is decided upon.
