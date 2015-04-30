@@ -218,9 +218,11 @@ Field | Type | Description
 lastid | Integer | Id of the last retrieved configuration. This field can be omitted when making the first call.
 
 ### Response
+Response will be the next (single) update in configuration with its id. If there has been no configuration changes, 'nil' will be returned.
 
 Field | Type | Description
 ------|------|------------
 id | Integer | Id of the retrieved configuration command.
 cmd | Hash | The configuration command (as sent over REST).
 
+You may need to continuously poll for configuration updates until a 'nil' is retrieved after which keep polling with a delay. This mechanism need to be following until an elegant notification technique is decided upon.
